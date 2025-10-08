@@ -1,0 +1,411 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  color: #fff;
+  padding: 3rem;
+}
+
+/* Navigation Bar Container */
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;
+  background: transparent; /* can change to rgba(255,255,255,0.95) for solid look */
+  z-index: 1000;
+}
+
+/* Logo Styling */
+nav .logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111; /* change to white (#fff) for dark backgrounds */
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* Navigation Links */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px; /* spacing between links */
+  margin: 0;
+  padding: 0;
+}
+
+/* Link Styling */
+nav ul li a {
+  text-decoration: none;
+  color: #111; /* or #fff if background is dark */
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+  color: #ff6b35; /* accent color */
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Active Page Link */
+nav ul li a.active {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+
+/* Optional: active link style */
+nav ul li a.active {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: linear-gradient(to right, #ff6600, #6c63ff);
+  color: white;
+}
+
+.hero .btn {
+  margin-top: 1rem;
+  display: inline-block;
+  background: #fff;
+  color: #222;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.hero .btn:hover {
+  background: #ff6600;
+  color: #fff;
+}
+
+/* About */
+.about {
+  padding: 5rem 2rem;
+  background: #fafafa;
+  text-align: center;
+}
+.about p {
+  max-width: 800px;
+  margin: 1rem auto;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Services */
+.services {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.service-card {
+  padding: 2rem;
+  background: #f4f4f4;
+  border-radius: 10px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  background: #ff6600;
+  color: white;
+}
+
+/* Portfolio Section */
+.portfolio-section {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Portfolio Section */
+#portfolio {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fafafa;
+}
+
+#portfolio h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.portfolio-category {
+  margin-bottom: 50px;
+}
+
+.portfolio-category h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Horizontal Grid */
+.portfolio-grid {
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  flex-wrap: wrap;          /* Wrap on small screens */
+  gap: 20px;
+}
+
+/* Portfolio Item */
+.portfolio-item {
+  position: relative;
+  width: 250px;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Hover Overlay */
+.portfolio-item .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 102, 0, 0.9); /* orange */
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.portfolio-item:hover .overlay {
+  opacity: 25;
+}
+/* Modal container */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto; /* Scroll if needed */
+  background-color: rgba(0,0,0,0.7);
+}
+
+/* Modal content box */
+.modal-content {
+  position: relative;
+  margin: 5% auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 900px;       /* Desktop max width */
+  max-height: 80vh;       /* Keep content inside viewport */
+  overflow-y: auto;       /* Scroll vertically if content overflows */
+  background: #fff;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Images inside modal */
+.modal-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  border-radius: 6px;
+}
+
+/* ---------- Responsive for Mobile ---------- */
+@media (max-width: 768px) {
+  .modal-content {
+    width: 95%;         /* Use almost full width */
+    margin: 10% auto;   /* Push down a bit for header space */
+    padding: 15px;
+    max-height: 85vh;   /* Slightly taller for small screens */
+  }
+
+  .modal-content img {
+    margin: 8px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-content {
+    width: 100%;        /* Full width on very small screens */
+    height: 100%;       /* Take full height */
+    margin: 0;          /* No margin so it fills screen */
+    border-radius: 0;   /* No rounding for edge-to-edge fit */
+    max-height: 100vh;  
+  }
+
+  .modal-content img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+
+/* Modal Body Layout */
+.modal-body-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 30px;
+}
+
+.modal-body-item:nth-child(even) {
+  flex-direction: row-reverse; /* zigzag effect */
+}
+
+.modal-body-item img {
+  max-width: 100%;
+  max-height: 400px;   /* keeps images from being too tall */
+  width: auto;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  object-fit: contain; /* ensures whole image fits inside box */
+}
+
+.modal-body-item p {
+  width: 50%;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #444;
+  border-left: 3px solid orange;
+  padding-left: 15px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.testimonial-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  font-style: italic;
+}
+.testimonial-card h4 {
+  margin-top: 1rem;
+  font-style: normal;
+  color: #6c2bd9;
+}
+
+/* Contact */
+.contact {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 1rem auto;
+  gap: 1rem;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  background: #ff6600;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact button:hover {
+  background: #6c63ff;
+}
+.socials {
+  text-align: center;      /* Center icons horizontally */
+  margin: 30px 0;
+}
+
+.socials a {
+  display: inline-block;
+  margin: 0 15px;
+  font-size: 28px;        /* Icon size */
+  color: #333;            /* Default color */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.socials a:hover {
+  color: #ff6600;         /* Hover orange */
+  transform: scale(1.2);  /* Slight zoom */
+}
+
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}

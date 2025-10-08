@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixelflow Studio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">Pixelflow Studio</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <h2>Creative Designs for Bold Brands</h2>
+    <p>Posters • Logos • Motion Design • Publications</p>
+    <a href="#portfolio" class="btn">See Our Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Pixelflow Studio</h2>
+    <p>We are a creative design studio specializing in bold, modern, and professional visuals. From stunning posters and logos to motion graphics and publications, we help brands communicate with clarity and style. Our mission is to bring ideas to life through design that resonates with your audience.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="service-card">Poster & Flyer Design</div>
+      <div class="service-card">Logo Design</div>
+      <div class="service-card">Motion Design (Coming Soon)</div>
+      <div class="service-card">Publications</div>
+    </div>
+  </section>
+<!-- Portfolio Section -->
+<section id="portfolio">
+  <h2>Our Work</h2>
+
+  <!-- Posters -->
+  <div class="portfolio-category">
+    <h3>Posters</h3>
+    <div class="portfolio-grid">
+      <div class="portfolio-item" onclick="openPortfolioModal('poster1')">
+        <img src="Biryani Poster.png" alt="Poster Preview">
+        <div class="overlay">Click to View</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Logos -->
+  <div class="portfolio-category">
+    <h3>Logos</h3>
+    <div class="portfolio-grid">
+      <div class="portfolio-item" onclick="openPortfolioModal('logo1')">
+        <img src="Cielo logo-01.png" alt="Logo Preview">
+        <div class="overlay">Click to View</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mockups -->
+  <div class="portfolio-category">
+    <h3>Mockups</h3>
+    <div class="portfolio-grid">
+      <div class="portfolio-item" onclick="openPortfolioModal('mockup1')">
+        <img src="Free Three Convex Falgs Mockup.png" alt="Mockup Preview">
+        <div class="overlay">Click to View</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="portfolioModal" class="portfolio-modal">
+  <span class="close" onclick="closePortfolioModal()">&times;</span>
+  <div id="modalBody" class="modal-body"></div>
+</div>
+
+   <!-- Testimonials -->
+  <section id="testimonials" class="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <p>"Pixelflow Studio delivered a stunning logo for our startup. Professional, fast, and creative!"</p>
+        <h4>- Sarah M.</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"We loved the posters they designed. They really captured the energy of our event!"</p>
+        <h4>- John K.</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"Super easy to work with and the final result exceeded expectations. Highly recommended!"</p>
+        <h4>- Linda A.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:hello@pixelflowstudio.co.ke">hello@pixelflowstudio.co.ke</a></p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+<!-- Socials Section -->
+<section class="socials">
+  <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/@Pixelflows97549" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://instagram.com/pixel_flow.studio?igsh=MTk1Y3Rib2g0emZxYQ==" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</section>
+
+<!-- Add Font Awesome CDN in <head> if not already included -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Pixelflow Studio. All Rights Reserved.</p>
+  </footer>
+
+  <script src="index.js" defer></script>
+</body>
+</html>
